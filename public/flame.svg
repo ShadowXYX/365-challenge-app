@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="flameGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd60a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ffc300;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6b35;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Flame shape -->
+  <path d="M50 10 C40 25, 35 40, 35 55 C35 70, 40 80, 50 90 C60 80, 65 70, 65 55 C65 40, 60 25, 50 10 Z" 
+        fill="url(#flameGradient)" 
+        stroke="#ffd60a" 
+        stroke-width="2"/>
+  
+  <!-- Inner flame highlight -->
+  <ellipse cx="50" cy="60" rx="8" ry="15" fill="#ffd60a" opacity="0.6"/>
+</svg>
