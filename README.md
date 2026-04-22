@@ -191,7 +191,7 @@ MIT License - Úsalo como quieras
 
 ## 👨‍💻 Desarrollador
 
-Creado con ❤️ como MVP de un sistema de retos diarios
+Creado como MVP de un sistema de retos diarios
 
 ---
 
